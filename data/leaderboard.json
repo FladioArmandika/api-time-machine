@@ -37,7 +37,7 @@
       "hard": 3,
       "soft": 14,
       "breakingMonths": 3,
-      "changedMonths": 11,
+      "changedMonths": 12,
       "hardUnstable": 0
     },
     "operations": 297,
@@ -229,7 +229,7 @@
       "hard": 14,
       "soft": 49,
       "breakingMonths": 8,
-      "changedMonths": 11,
+      "changedMonths": 12,
       "hardUnstable": 0
     },
     "operations": 302,
@@ -277,10 +277,10 @@
       "hard": 169,
       "soft": 147,
       "breakingMonths": 11,
-      "changedMonths": 11,
+      "changedMonths": 12,
       "hardUnstable": 135
     },
-    "operations": 1868,
+    "operations": 1872,
     "worstMonth": {
       "month": "2026-11",
       "hard": 72,
@@ -317,18 +317,18 @@
     "name": "Cloudflare",
     "score": {
       "value": 29,
-      "pressure": 18.517,
+      "pressure": 18.675,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 669,
-      "soft": 1580,
-      "breakingMonths": 11,
-      "changedMonths": 11,
+      "hard": 675,
+      "soft": 1581,
+      "breakingMonths": 12,
+      "changedMonths": 12,
       "hardUnstable": 63
     },
-    "operations": 3951,
+    "operations": 3952,
     "worstMonth": {
       "month": "2026-09",
       "hard": 107,
@@ -389,18 +389,18 @@
     "name": "OpenAI",
     "score": {
       "value": 2,
-      "pressure": 55.63,
+      "pressure": 55.88,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 223,
+      "hard": 224,
       "soft": 141,
-      "breakingMonths": 5,
-      "changedMonths": 5,
+      "breakingMonths": 6,
+      "changedMonths": 6,
       "hardUnstable": 0
     },
-    "operations": 388,
+    "operations": 400,
     "worstMonth": {
       "month": "2026-11",
       "hard": 99,

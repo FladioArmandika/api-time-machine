@@ -2,8 +2,8 @@
   {
     "id": "most-break-months",
     "apiId": "cloudflare",
-    "figure": "11/12",
-    "text": "Cloudflare shipped a breaking change in 11 of the last 12 months."
+    "figure": "12/12",
+    "text": "Cloudflare shipped a breaking change in 12 of the last 12 months."
   },
   {
     "id": "worst-month",
@@ -20,13 +20,13 @@
   {
     "id": "most-soft",
     "apiId": "cloudflare",
-    "figure": "1580",
-    "text": "Cloudflare made 1,580 \"soft\" changes in a year: new enum values and response types that strict clients can trip on."
+    "figure": "1581",
+    "text": "Cloudflare made 1,581 \"soft\" changes in a year: new enum values and response types that strict clients can trip on."
   },
   {
     "id": "this-year",
     "apiId": "cloudflare",
-    "figure": "669",
-    "text": "Cloudflare leads 2026 with 669 breaking changes so far."
+    "figure": "675",
+    "text": "Cloudflare leads 2026 with 675 breaking changes so far."
   }
 ]
