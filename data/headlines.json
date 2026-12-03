@@ -20,13 +20,13 @@
   {
     "id": "most-soft",
     "apiId": "cloudflare",
-    "figure": "1581",
-    "text": "Cloudflare made 1,581 \"soft\" changes in a year: new enum values and response types that strict clients can trip on."
+    "figure": "1596",
+    "text": "Cloudflare made 1,596 \"soft\" changes in a year: new enum values and response types that strict clients can trip on."
   },
   {
     "id": "this-year",
     "apiId": "cloudflare",
-    "figure": "675",
-    "text": "Cloudflare leads 2026 with 675 breaking changes so far."
+    "figure": "681",
+    "text": "Cloudflare leads 2026 with 681 breaking changes so far."
   }
 ]
