@@ -125,13 +125,13 @@
     "name": "GitHub",
     "score": {
       "value": 74,
-      "pressure": 4.511,
+      "pressure": 4.53,
       "label": "Fair",
       "icon": "🌤"
     },
     "last12": {
       "hard": 115,
-      "soft": 71,
+      "soft": 72,
       "breakingMonths": 10,
       "changedMonths": 12,
       "hardUnstable": 0
@@ -280,7 +280,7 @@
       "changedMonths": 12,
       "hardUnstable": 135
     },
-    "operations": 1872,
+    "operations": 1880,
     "worstMonth": {
       "month": "2026-11",
       "hard": 72,
@@ -317,18 +317,18 @@
     "name": "Cloudflare",
     "score": {
       "value": 28,
-      "pressure": 19.002,
+      "pressure": 19.026,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 684,
+      "hard": 685,
       "soft": 1597,
       "breakingMonths": 12,
       "changedMonths": 12,
-      "hardUnstable": 63
+      "hardUnstable": 64
     },
-    "operations": 3967,
+    "operations": 3976,
     "worstMonth": {
       "month": "2026-09",
       "hard": 107,
@@ -389,18 +389,18 @@
     "name": "OpenAI",
     "score": {
       "value": 2,
-      "pressure": 56.63,
+      "pressure": 56.698,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 226,
-      "soft": 145,
+      "soft": 147,
       "breakingMonths": 6,
       "changedMonths": 6,
       "hardUnstable": 0
     },
-    "operations": 400,
+    "operations": 421,
     "worstMonth": {
       "month": "2026-11",
       "hard": 99,
@@ -437,13 +437,13 @@
     "name": "Vercel",
     "score": {
       "value": 1,
-      "pressure": 73.312,
+      "pressure": 73.618,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 363,
-      "soft": 454,
+      "soft": 460,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 0
