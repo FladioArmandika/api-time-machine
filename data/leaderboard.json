@@ -221,7 +221,7 @@
     "name": "Asana",
     "score": {
       "value": 68,
-      "pressure": 5.882,
+      "pressure": 5.876,
       "label": "Showers",
       "icon": "🌧"
     },
@@ -232,7 +232,7 @@
       "changedMonths": 12,
       "hardUnstable": 0
     },
-    "operations": 302,
+    "operations": 306,
     "worstMonth": {
       "month": "2023-07",
       "hard": 7,
@@ -269,16 +269,16 @@
     "name": "Datadog",
     "score": {
       "value": 56,
-      "pressure": 8.796,
+      "pressure": 8.809,
       "label": "Showers",
       "icon": "🌧"
     },
     "last12": {
       "hard": 169,
-      "soft": 147,
+      "soft": 148,
       "breakingMonths": 11,
       "changedMonths": 12,
-      "hardUnstable": 135
+      "hardUnstable": 145
     },
     "operations": 1880,
     "worstMonth": {
@@ -292,16 +292,16 @@
     "id": "resend",
     "name": "Resend",
     "score": {
-      "value": 39,
-      "pressure": 14.214,
+      "value": 38,
+      "pressure": 14.388,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 23,
-      "soft": 13,
+      "soft": 14,
       "breakingMonths": 6,
-      "changedMonths": 11,
+      "changedMonths": 12,
       "hardUnstable": 0
     },
     "operations": 144,
@@ -317,18 +317,18 @@
     "name": "Cloudflare",
     "score": {
       "value": 28,
-      "pressure": 19.026,
+      "pressure": 19.042,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 685,
-      "soft": 1597,
+      "soft": 1600,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 64
     },
-    "operations": 3976,
+    "operations": 3997,
     "worstMonth": {
       "month": "2026-09",
       "hard": 107,
@@ -388,14 +388,14 @@
     "id": "openai",
     "name": "OpenAI",
     "score": {
-      "value": 2,
-      "pressure": 56.698,
+      "value": 1,
+      "pressure": 68.397,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 226,
-      "soft": 147,
+      "hard": 274,
+      "soft": 152,
       "breakingMonths": 6,
       "changedMonths": 6,
       "hardUnstable": 0
@@ -437,7 +437,7 @@
     "name": "Vercel",
     "score": {
       "value": 1,
-      "pressure": 73.618,
+      "pressure": 73.603,
       "label": "Storms",
       "icon": "⛈"
     },
@@ -448,7 +448,7 @@
       "changedMonths": 12,
       "hardUnstable": 0
     },
-    "operations": 490,
+    "operations": 495,
     "worstMonth": {
       "month": "2026-09",
       "hard": 216,
