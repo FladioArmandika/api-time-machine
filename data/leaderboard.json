@@ -125,18 +125,18 @@
     "name": "GitHub",
     "score": {
       "value": 74,
-      "pressure": 4.53,
+      "pressure": 4.549,
       "label": "Fair",
       "icon": "🌤"
     },
     "last12": {
       "hard": 115,
-      "soft": 72,
+      "soft": 73,
       "breakingMonths": 10,
       "changedMonths": 12,
       "hardUnstable": 0
     },
-    "operations": 1288,
+    "operations": 1294,
     "worstMonth": {
       "month": "2021-04",
       "hard": 125,
@@ -269,18 +269,18 @@
     "name": "Datadog",
     "score": {
       "value": 56,
-      "pressure": 8.809,
+      "pressure": 8.823,
       "label": "Showers",
       "icon": "🌧"
     },
     "last12": {
       "hard": 169,
-      "soft": 148,
+      "soft": 149,
       "breakingMonths": 11,
       "changedMonths": 12,
       "hardUnstable": 145
     },
-    "operations": 1880,
+    "operations": 1883,
     "worstMonth": {
       "month": "2026-11",
       "hard": 72,
@@ -317,13 +317,13 @@
     "name": "Cloudflare",
     "score": {
       "value": 28,
-      "pressure": 19.042,
+      "pressure": 19.067,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 685,
-      "soft": 1600,
+      "soft": 1604,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 64
@@ -389,12 +389,12 @@
     "name": "OpenAI",
     "score": {
       "value": 1,
-      "pressure": 68.397,
+      "pressure": 69.822,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 274,
+      "hard": 280,
       "soft": 152,
       "breakingMonths": 6,
       "changedMonths": 6,
