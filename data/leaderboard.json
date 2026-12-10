@@ -268,19 +268,19 @@
     "id": "datadog",
     "name": "Datadog",
     "score": {
-      "value": 56,
-      "pressure": 8.823,
+      "value": 50,
+      "pressure": 10.289,
       "label": "Showers",
       "icon": "🌧"
     },
     "last12": {
-      "hard": 169,
-      "soft": 149,
-      "breakingMonths": 11,
+      "hard": 195,
+      "soft": 156,
+      "breakingMonths": 12,
       "changedMonths": 12,
-      "hardUnstable": 145
+      "hardUnstable": 152
     },
-    "operations": 1883,
+    "operations": 1893,
     "worstMonth": {
       "month": "2026-11",
       "hard": 72,
@@ -317,16 +317,16 @@
     "name": "Cloudflare",
     "score": {
       "value": 28,
-      "pressure": 19.067,
+      "pressure": 19.155,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 685,
-      "soft": 1604,
+      "soft": 1618,
       "breakingMonths": 12,
       "changedMonths": 12,
-      "hardUnstable": 64
+      "hardUnstable": 65
     },
     "operations": 3997,
     "worstMonth": {
@@ -437,18 +437,18 @@
     "name": "Vercel",
     "score": {
       "value": 1,
-      "pressure": 73.603,
+      "pressure": 73.774,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 363,
-      "soft": 460,
+      "soft": 464,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 0
     },
-    "operations": 495,
+    "operations": 504,
     "worstMonth": {
       "month": "2026-09",
       "hard": 216,
