@@ -20,8 +20,8 @@
   {
     "id": "most-soft",
     "apiId": "cloudflare",
-    "figure": "1636",
-    "text": "Cloudflare made 1,636 \"soft\" changes in a year: new enum values and response types that strict clients can trip on."
+    "figure": "1638",
+    "text": "Cloudflare made 1,638 \"soft\" changes in a year: new enum values and response types that strict clients can trip on."
   },
   {
     "id": "this-year",

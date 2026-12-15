@@ -52,16 +52,16 @@
     "id": "square",
     "name": "Square",
     "score": {
-      "value": 81,
-      "pressure": 3.198,
+      "value": 80,
+      "pressure": 3.348,
       "label": "Fair",
       "icon": "🌤"
     },
     "last12": {
       "hard": 18,
-      "soft": 15,
+      "soft": 17,
       "breakingMonths": 2,
-      "changedMonths": 5,
+      "changedMonths": 6,
       "hardUnstable": 0
     },
     "operations": 332,
@@ -125,18 +125,18 @@
     "name": "GitHub",
     "score": {
       "value": 74,
-      "pressure": 4.549,
+      "pressure": 4.568,
       "label": "Fair",
       "icon": "🌤"
     },
     "last12": {
       "hard": 115,
-      "soft": 73,
+      "soft": 74,
       "breakingMonths": 10,
       "changedMonths": 12,
       "hardUnstable": 0
     },
-    "operations": 1295,
+    "operations": 1301,
     "worstMonth": {
       "month": "2021-04",
       "hard": 125,
@@ -181,7 +181,7 @@
       "hard": 19,
       "soft": 21,
       "breakingMonths": 8,
-      "changedMonths": 12,
+      "changedMonths": 11,
       "hardUnstable": 0
     },
     "operations": 250,
@@ -220,14 +220,14 @@
     "id": "asana",
     "name": "Asana",
     "score": {
-      "value": 67,
-      "pressure": 6.031,
+      "value": 65,
+      "pressure": 6.352,
       "label": "Showers",
       "icon": "🌧"
     },
     "last12": {
       "hard": 14,
-      "soft": 56,
+      "soft": 60,
       "breakingMonths": 8,
       "changedMonths": 12,
       "hardUnstable": 0
@@ -269,18 +269,18 @@
     "name": "Datadog",
     "score": {
       "value": 48,
-      "pressure": 10.933,
+      "pressure": 11.083,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 207,
-      "soft": 160,
+      "hard": 209,
+      "soft": 164,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 154
     },
-    "operations": 1930,
+    "operations": 1935,
     "worstMonth": {
       "month": "2026-11",
       "hard": 72,
@@ -293,18 +293,18 @@
     "name": "Cloudflare",
     "score": {
       "value": 28,
-      "pressure": 19.264,
+      "pressure": 19.275,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 685,
-      "soft": 1636,
+      "soft": 1638,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 65
     },
-    "operations": 4014,
+    "operations": 4023,
     "worstMonth": {
       "month": "2026-09",
       "hard": 107,
@@ -413,13 +413,13 @@
     "name": "Vercel",
     "score": {
       "value": 1,
-      "pressure": 74.27,
+      "pressure": 76.006,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 365,
-      "soft": 466,
+      "hard": 373,
+      "soft": 469,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 0
@@ -437,13 +437,13 @@
     "name": "OpenAI",
     "score": {
       "value": 0,
-      "pressure": 91.924,
+      "pressure": 91.983,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 364,
-      "soft": 194,
+      "soft": 195,
       "breakingMonths": 6,
       "changedMonths": 6,
       "hardUnstable": 0
