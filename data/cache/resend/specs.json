@@ -153,5 +153,10 @@
     "valid": true,
     "openapi": "3.1.2",
     "operations": 145
+  },
+  "d5fa1f1b286d3049c5d9429d75ceee3421c94f7a": {
+    "valid": true,
+    "openapi": "3.1.2",
+    "operations": 145
   }
 }
