@@ -124,19 +124,19 @@
     "id": "github",
     "name": "GitHub",
     "score": {
-      "value": 74,
-      "pressure": 4.568,
+      "value": 73,
+      "pressure": 4.625,
       "label": "Fair",
       "icon": "🌤"
     },
     "last12": {
       "hard": 115,
-      "soft": 74,
+      "soft": 77,
       "breakingMonths": 10,
       "changedMonths": 12,
       "hardUnstable": 0
     },
-    "operations": 1304,
+    "operations": 1307,
     "worstMonth": {
       "month": "2021-04",
       "hard": 125,
@@ -268,19 +268,19 @@
     "id": "datadog",
     "name": "Datadog",
     "score": {
-      "value": 48,
-      "pressure": 11.155,
+      "value": 47,
+      "pressure": 11.204,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 209,
-      "soft": 172,
+      "hard": 210,
+      "soft": 174,
       "breakingMonths": 12,
       "changedMonths": 12,
-      "hardUnstable": 154
+      "hardUnstable": 156
     },
-    "operations": 1961,
+    "operations": 1983,
     "worstMonth": {
       "month": "2026-11",
       "hard": 72,
@@ -293,18 +293,18 @@
     "name": "Cloudflare",
     "score": {
       "value": 27,
-      "pressure": 19.373,
+      "pressure": 19.409,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 686,
-      "soft": 1650,
+      "soft": 1659,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 65
     },
-    "operations": 4027,
+    "operations": 4119,
     "worstMonth": {
       "month": "2026-09",
       "hard": 107,
@@ -413,18 +413,18 @@
     "name": "Vercel",
     "score": {
       "value": 1,
-      "pressure": 76.006,
+      "pressure": 77.069,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 373,
-      "soft": 469,
+      "hard": 378,
+      "soft": 476,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 0
     },
-    "operations": 504,
+    "operations": 532,
     "worstMonth": {
       "month": "2026-09",
       "hard": 216,
@@ -437,7 +437,7 @@
     "name": "OpenAI",
     "score": {
       "value": 0,
-      "pressure": 91.147,
+      "pressure": 90.984,
       "label": "Storms",
       "icon": "⛈"
     },
@@ -448,7 +448,7 @@
       "changedMonths": 6,
       "hardUnstable": 0
     },
-    "operations": 435,
+    "operations": 437,
     "worstMonth": {
       "month": "2026-12",
       "hard": 141,
