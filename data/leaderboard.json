@@ -437,12 +437,12 @@
     "name": "OpenAI",
     "score": {
       "value": 0,
-      "pressure": 84.405,
+      "pressure": 84.863,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 335,
+      "hard": 337,
       "soft": 196,
       "breakingMonths": 6,
       "changedMonths": 6,
@@ -451,8 +451,8 @@
     "operations": 437,
     "worstMonth": {
       "month": "2026-12",
-      "hard": 112,
-      "hardOperations": 42
+      "hard": 114,
+      "hardOperations": 43
     }
   }
 ]
