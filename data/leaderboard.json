@@ -269,18 +269,18 @@
     "name": "Datadog",
     "score": {
       "value": 46,
-      "pressure": 11.673,
+      "pressure": 11.692,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 220,
-      "soft": 175,
+      "soft": 178,
       "breakingMonths": 12,
       "changedMonths": 12,
-      "hardUnstable": 157
+      "hardUnstable": 159
     },
-    "operations": 2016,
+    "operations": 2029,
     "worstMonth": {
       "month": "2026-11",
       "hard": 72,
@@ -317,13 +317,13 @@
     "name": "Resend",
     "score": {
       "value": 14,
-      "pressure": 29.625,
+      "pressure": 29.454,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 44,
-      "soft": 19,
+      "soft": 18,
       "breakingMonths": 7,
       "changedMonths": 12,
       "hardUnstable": 0
@@ -413,18 +413,18 @@
     "name": "Vercel",
     "score": {
       "value": 1,
-      "pressure": 77.445,
+      "pressure": 77.52,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 379,
+      "hard": 380,
       "soft": 480,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 0
     },
-    "operations": 532,
+    "operations": 543,
     "worstMonth": {
       "month": "2026-09",
       "hard": 216,
