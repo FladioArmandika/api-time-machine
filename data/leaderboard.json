@@ -293,13 +293,13 @@
     "name": "Cloudflare",
     "score": {
       "value": 27,
-      "pressure": 19.635,
+      "pressure": 19.641,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 689,
-      "soft": 1686,
+      "soft": 1687,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 67
