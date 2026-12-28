@@ -413,7 +413,7 @@
     "name": "Vercel",
     "score": {
       "value": 1,
-      "pressure": 77.532,
+      "pressure": 77.503,
       "label": "Storms",
       "icon": "⛈"
     },
@@ -424,7 +424,7 @@
       "changedMonths": 12,
       "hardUnstable": 0
     },
-    "operations": 551,
+    "operations": 554,
     "worstMonth": {
       "month": "2026-09",
       "hard": 216,
