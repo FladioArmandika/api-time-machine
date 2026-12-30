@@ -269,18 +269,18 @@
     "name": "Datadog",
     "score": {
       "value": 46,
-      "pressure": 11.7,
+      "pressure": 11.737,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 221,
+      "hard": 222,
       "soft": 179,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 159
     },
-    "operations": 2066,
+    "operations": 2074,
     "worstMonth": {
       "month": "2026-11",
       "hard": 72,
@@ -389,12 +389,12 @@
     "name": "Supabase",
     "score": {
       "value": 1,
-      "pressure": 69.475,
+      "pressure": 70.043,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 168,
+      "hard": 169,
       "soft": 83,
       "breakingMonths": 11,
       "changedMonths": 12,
