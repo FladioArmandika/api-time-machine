@@ -269,13 +269,13 @@
     "name": "Datadog",
     "score": {
       "value": 46,
-      "pressure": 11.737,
+      "pressure": 11.749,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
       "hard": 222,
-      "soft": 179,
+      "soft": 180,
       "breakingMonths": 12,
       "changedMonths": 12,
       "hardUnstable": 159
