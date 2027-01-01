@@ -5,7 +5,7 @@
     "name": "Twilio",
     "score": {
       "value": 100,
-      "pressure": 0.057,
+      "pressure": 0.05,
       "label": "Clear",
       "icon": "☀️"
     },
@@ -13,7 +13,7 @@
       "hard": 0,
       "soft": 1,
       "breakingMonths": 0,
-      "changedMonths": 10,
+      "changedMonths": 9,
       "hardUnstable": 0
     },
     "operations": 197,
@@ -28,16 +28,16 @@
     "id": "box",
     "name": "Box",
     "score": {
-      "value": 92,
-      "pressure": 1.17,
+      "value": 94,
+      "pressure": 0.958,
       "label": "Clear",
       "icon": "☀️"
     },
     "last12": {
-      "hard": 3,
+      "hard": 2,
       "soft": 14,
-      "breakingMonths": 3,
-      "changedMonths": 12,
+      "breakingMonths": 2,
+      "changedMonths": 11,
       "hardUnstable": 0
     },
     "operations": 297,
@@ -49,11 +49,35 @@
   },
   {
     "rank": 3,
+    "id": "github",
+    "name": "GitHub",
+    "score": {
+      "value": 85,
+      "pressure": 2.352,
+      "label": "Clear",
+      "icon": "☀️"
+    },
+    "last12": {
+      "hard": 39,
+      "soft": 76,
+      "breakingMonths": 9,
+      "changedMonths": 11,
+      "hardUnstable": 0
+    },
+    "operations": 1307,
+    "worstMonth": {
+      "month": "2021-04",
+      "hard": 125,
+      "hardOperations": 81
+    }
+  },
+  {
+    "rank": 4,
     "id": "square",
     "name": "Square",
     "score": {
-      "value": 80,
-      "pressure": 3.348,
+      "value": 82,
+      "pressure": 2.983,
       "label": "Fair",
       "icon": "🌤"
     },
@@ -72,12 +96,12 @@
     }
   },
   {
-    "rank": 4,
+    "rank": 5,
     "id": "okta",
     "name": "Okta",
     "score": {
-      "value": 76,
-      "pressure": 4.072,
+      "value": 79,
+      "pressure": 3.628,
       "label": "Fair",
       "icon": "🌤"
     },
@@ -96,12 +120,12 @@
     }
   },
   {
-    "rank": 5,
+    "rank": 6,
     "id": "pagerduty",
     "name": "PagerDuty",
     "score": {
-      "value": 75,
-      "pressure": 4.389,
+      "value": 77,
+      "pressure": 3.91,
       "label": "Fair",
       "icon": "🌤"
     },
@@ -109,7 +133,7 @@
       "hard": 23,
       "soft": 27,
       "breakingMonths": 5,
-      "changedMonths": 12,
+      "changedMonths": 11,
       "hardUnstable": 0
     },
     "operations": 477,
@@ -120,44 +144,20 @@
     }
   },
   {
-    "rank": 6,
-    "id": "github",
-    "name": "GitHub",
-    "score": {
-      "value": 73,
-      "pressure": 4.625,
-      "label": "Fair",
-      "icon": "🌤"
-    },
-    "last12": {
-      "hard": 115,
-      "soft": 77,
-      "breakingMonths": 10,
-      "changedMonths": 12,
-      "hardUnstable": 0
-    },
-    "operations": 1307,
-    "worstMonth": {
-      "month": "2021-04",
-      "hard": 125,
-      "hardOperations": 81
-    }
-  },
-  {
     "rank": 7,
     "id": "stripe",
     "name": "Stripe",
     "score": {
-      "value": 71,
-      "pressure": 5.168,
+      "value": 74,
+      "pressure": 4.519,
       "label": "Fair",
       "icon": "🌤"
     },
     "last12": {
       "hard": 41,
-      "soft": 90,
+      "soft": 82,
       "breakingMonths": 5,
-      "changedMonths": 9,
+      "changedMonths": 8,
       "hardUnstable": 0
     },
     "operations": 612,
@@ -172,8 +172,8 @@
     "id": "figma",
     "name": "Figma",
     "score": {
-      "value": 70,
-      "pressure": 5.3,
+      "value": 73,
+      "pressure": 4.722,
       "label": "Fair",
       "icon": "🌤"
     },
@@ -181,7 +181,7 @@
       "hard": 4,
       "soft": 5,
       "breakingMonths": 1,
-      "changedMonths": 7,
+      "changedMonths": 6,
       "hardUnstable": 0
     },
     "operations": 59,
@@ -196,16 +196,16 @@
     "id": "discord",
     "name": "Discord",
     "score": {
-      "value": 69,
-      "pressure": 5.561,
-      "label": "Showers",
-      "icon": "🌧"
+      "value": 72,
+      "pressure": 4.845,
+      "label": "Fair",
+      "icon": "🌤"
     },
     "last12": {
       "hard": 19,
-      "soft": 25,
+      "soft": 21,
       "breakingMonths": 8,
-      "changedMonths": 12,
+      "changedMonths": 11,
       "hardUnstable": 0
     },
     "operations": 250,
@@ -220,16 +220,16 @@
     "id": "adyen",
     "name": "Adyen",
     "score": {
-      "value": 63,
-      "pressure": 6.99,
+      "value": 67,
+      "pressure": 6.004,
       "label": "Showers",
       "icon": "🌧"
     },
     "last12": {
       "hard": 4,
-      "soft": 4,
+      "soft": 3,
       "breakingMonths": 2,
-      "changedMonths": 10,
+      "changedMonths": 9,
       "hardUnstable": 0
     },
     "operations": 28,
@@ -244,8 +244,8 @@
     "id": "asana",
     "name": "Asana",
     "score": {
-      "value": 62,
-      "pressure": 7.076,
+      "value": 65,
+      "pressure": 6.475,
       "label": "Showers",
       "icon": "🌧"
     },
@@ -253,7 +253,7 @@
       "hard": 14,
       "soft": 69,
       "breakingMonths": 8,
-      "changedMonths": 12,
+      "changedMonths": 11,
       "hardUnstable": 0
     },
     "operations": 311,
@@ -268,17 +268,17 @@
     "id": "datadog",
     "name": "Datadog",
     "score": {
-      "value": 46,
-      "pressure": 11.749,
-      "label": "Storms",
-      "icon": "⛈"
+      "value": 51,
+      "pressure": 10.24,
+      "label": "Showers",
+      "icon": "🌧"
     },
     "last12": {
-      "hard": 222,
-      "soft": 180,
-      "breakingMonths": 12,
-      "changedMonths": 12,
-      "hardUnstable": 159
+      "hard": 216,
+      "soft": 175,
+      "breakingMonths": 11,
+      "changedMonths": 11,
+      "hardUnstable": 158
     },
     "operations": 2074,
     "worstMonth": {
@@ -292,16 +292,16 @@
     "id": "cloudflare",
     "name": "Cloudflare",
     "score": {
-      "value": 27,
-      "pressure": 19.641,
+      "value": 32,
+      "pressure": 17.083,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 689,
-      "soft": 1687,
-      "breakingMonths": 12,
-      "changedMonths": 12,
+      "hard": 662,
+      "soft": 1624,
+      "breakingMonths": 11,
+      "changedMonths": 11,
       "hardUnstable": 67
     },
     "operations": 4159,
@@ -316,16 +316,16 @@
     "id": "resend",
     "name": "Resend",
     "score": {
-      "value": 14,
-      "pressure": 29.214,
+      "value": 18,
+      "pressure": 25.67,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 44,
+      "hard": 43,
       "soft": 19,
-      "breakingMonths": 7,
-      "changedMonths": 12,
+      "breakingMonths": 6,
+      "changedMonths": 11,
       "hardUnstable": 0
     },
     "operations": 150,
@@ -340,16 +340,16 @@
     "id": "plaid",
     "name": "Plaid",
     "score": {
-      "value": 11,
-      "pressure": 33.251,
+      "value": 14,
+      "pressure": 29.314,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 109,
-      "soft": 170,
-      "breakingMonths": 10,
-      "changedMonths": 11,
+      "hard": 107,
+      "soft": 162,
+      "breakingMonths": 9,
+      "changedMonths": 10,
       "hardUnstable": 0
     },
     "operations": 354,
@@ -364,16 +364,16 @@
     "id": "sentry",
     "name": "Sentry",
     "score": {
-      "value": 3,
-      "pressure": 52.365,
+      "value": 5,
+      "pressure": 46.299,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 219,
+      "hard": 216,
       "soft": 50,
-      "breakingMonths": 11,
-      "changedMonths": 11,
+      "breakingMonths": 10,
+      "changedMonths": 10,
       "hardUnstable": 7
     },
     "operations": 295,
@@ -388,16 +388,16 @@
     "id": "supabase",
     "name": "Supabase",
     "score": {
-      "value": 1,
-      "pressure": 70.043,
+      "value": 2,
+      "pressure": 61.427,
       "label": "Storms",
       "icon": "⛈"
     },
     "last12": {
-      "hard": 169,
+      "hard": 163,
       "soft": 83,
-      "breakingMonths": 11,
-      "changedMonths": 12,
+      "breakingMonths": 10,
+      "changedMonths": 11,
       "hardUnstable": 0
     },
     "operations": 176,
@@ -409,35 +409,11 @@
   },
   {
     "rank": 18,
-    "id": "vercel",
-    "name": "Vercel",
-    "score": {
-      "value": 1,
-      "pressure": 77.503,
-      "label": "Storms",
-      "icon": "⛈"
-    },
-    "last12": {
-      "hard": 380,
-      "soft": 482,
-      "breakingMonths": 12,
-      "changedMonths": 12,
-      "hardUnstable": 0
-    },
-    "operations": 554,
-    "worstMonth": {
-      "month": "2026-09",
-      "hard": 216,
-      "hardOperations": 25
-    }
-  },
-  {
-    "rank": 19,
     "id": "openai",
     "name": "OpenAI",
     "score": {
-      "value": 0,
-      "pressure": 84.863,
+      "value": 1,
+      "pressure": 75.604,
       "label": "Storms",
       "icon": "⛈"
     },
@@ -453,6 +429,30 @@
       "month": "2026-12",
       "hard": 114,
       "hardOperations": 43
+    }
+  },
+  {
+    "rank": 19,
+    "id": "vercel",
+    "name": "Vercel",
+    "score": {
+      "value": 1,
+      "pressure": 63.717,
+      "label": "Storms",
+      "icon": "⛈"
+    },
+    "last12": {
+      "hard": 370,
+      "soft": 325,
+      "breakingMonths": 11,
+      "changedMonths": 11,
+      "hardUnstable": 0
+    },
+    "operations": 554,
+    "worstMonth": {
+      "month": "2026-09",
+      "hard": 216,
+      "hardOperations": 25
     }
   }
 ]
